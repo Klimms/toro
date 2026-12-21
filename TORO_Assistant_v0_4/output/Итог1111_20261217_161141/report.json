@@ -1,0 +1,462 @@
+{
+  "version": "0.3-iter3",
+  "input": "C:\\Users\\Александр\\Downloads\\Итог1111.pdf",
+  "sha256": "051877f3920d2ff43a149fb020acfc4a7d21f1dadc3538f40cd86e5731e4ec40",
+  "settings": {
+    "ocr": {
+      "mode": "both",
+      "tesseract_cmd": "",
+      "lang": "rus+eng",
+      "dpi": 300,
+      "psm": 6,
+      "osd": true,
+      "workers": 4,
+      "column_gap": 0.025,
+      "min_conf_single_source": 75
+    },
+    "segmentation": {
+      "min_header_markers": 3,
+      "header_markers": [
+        "резервирован",
+        "заказчик",
+        "инвентарн",
+        "срок выполн",
+        "категория ремонт",
+        "единица оборуд",
+        "техническое место"
+      ]
+    },
+    "dictionary": "config/work_dictionary.json"
+  },
+  "groups": [
+    {
+      "order_no": "140000002258",
+      "pages": [
+        {
+          "index": 6,
+          "link": "шапка заказа",
+          "note": ""
+        },
+        {
+          "index": 7,
+          "link": "предположение по структуре",
+          "note": ""
+        },
+        {
+          "index": 8,
+          "link": "предположение по структуре",
+          "note": ""
+        }
+      ],
+      "expected_options": [
+        3
+      ],
+      "number_reads": [
+        {
+          "value": "140000002258",
+          "raw": "140000002258",
+          "zone": "top",
+          "substitutions": 0,
+          "source": "ocr",
+          "line": "Заказ ТОРО № 140000002258"
+        }
+      ],
+      "issues": [
+        "стр. 8: номер и нумерация не прочитаны, страница присоединена только по ожидаемому количеству страниц — проверьте",
+        "стр. 9: номер и нумерация не прочитаны, страница присоединена только по ожидаемому количеству страниц — проверьте"
+      ],
+      "notes": [],
+      "output_file": "PDF_ТОРО\\140000002258.pdf",
+      "summary": {
+        "text": "ABP. 23.10.2025 АВТ-4 Ремонт КЛ",
+        "title": "ABP. 23.10.2025 АВТ-4 Ремонт КЛ ABM-3,3",
+        "title_truncated": true,
+        "main_operation": "",
+        "operations": [],
+        "facts": [
+          {
+            "kind": "title",
+            "value": "ABP. 23.10.2025 АВТ-4 Ремонт КЛ ABM-3,3",
+            "page": 6,
+            "source": "ocr",
+            "raw": "ABP. 23.10.2025 АВТ-4 Ремонт КЛ ABM-3,3",
+            "conf": 91.83333333333333,
+            "unit": "",
+            "status": "",
+            "note": ""
+          }
+        ],
+        "issues": [
+          "не найдена строка основной работы в таблице операций",
+          "не найдено обозначение оборудования (ни в наименовании, ни в шапке)",
+          "наименование, вероятно, обрезано при печати («…ABM-3,3»); последнее слово удалено — проверьте формулировку"
+        ],
+        "notes": [],
+        "method": "правила (без нейросети)",
+        "draft": false
+      },
+      "status": "Требует проверки",
+      "pages_1based": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "order_no": "140000002490",
+      "pages": [
+        {
+          "index": 9,
+          "link": "шапка заказа",
+          "note": ""
+        }
+      ],
+      "expected_options": [
+        1
+      ],
+      "number_reads": [
+        {
+          "value": "140000002490",
+          "raw": "140000002490",
+          "zone": "top",
+          "substitutions": 0,
+          "source": "text-layer",
+          "line": "3аказ ТоРо N9 140000002490"
+        },
+        {
+          "value": "140000002490",
+          "raw": "140000002490",
+          "zone": "top",
+          "substitutions": 0,
+          "source": "ocr",
+          "line": "Заказ TOPO Ne 140000002490"
+        }
+      ],
+      "issues": [],
+      "notes": [],
+      "output_file": "PDF_ТОРО\\140000002490.pdf",
+      "summary": {
+        "text": "Доп к ТОРО 130000002208 АВР 23.10.25.",
+        "title": "Доп к ТОРО 130000002208 АВР 23.10.25. Ре",
+        "title_truncated": true,
+        "main_operation": "",
+        "operations": [
+          "стр. 10 [ocr]: Демонтаж/монтаж после ремонта аппарата, изоляции из матов минеральных 60мм в 2 слоя с алюминиевым покрытием лист АД1 1,0мм, 100% объёмов работ выполняется с исп"
+        ],
+        "facts": [
+          {
+            "kind": "title",
+            "value": "Доп к ТОРО 130000002208 АВР 23.10.25. Ре",
+            "page": 9,
+            "source": "ocr",
+            "raw": "Доп к ТОРО 130000002208 АВР 23.10.25. Ре",
+            "conf": 93.28571428571429,
+            "unit": "",
+            "status": "",
+            "note": ""
+          }
+        ],
+        "issues": [
+          "не найдена строка основной работы в таблице операций",
+          "не найдено обозначение оборудования (ни в наименовании, ни в шапке)",
+          "наименование, вероятно, обрезано при печати («…Ре»); последнее слово удалено — проверьте формулировку"
+        ],
+        "notes": [],
+        "method": "правила (без нейросети)",
+        "draft": false
+      },
+      "status": "Требует проверки",
+      "pages_1based": [
+        10
+      ]
+    }
+  ],
+  "unassigned": [
+    {
+      "index": 0,
+      "reason": "перед страницей нет начала заказа (шапки)",
+      "candidates": [],
+      "output_file": "Нераспознанные_страницы\\стр_001.pdf"
+    },
+    {
+      "index": 1,
+      "reason": "перед страницей нет начала заказа (шапки)",
+      "candidates": [],
+      "output_file": "Нераспознанные_страницы\\стр_002.pdf"
+    },
+    {
+      "index": 2,
+      "reason": "перед страницей нет начала заказа (шапки)",
+      "candidates": [
+        "130000002206"
+      ],
+      "output_file": "Нераспознанные_страницы\\стр_003.pdf"
+    },
+    {
+      "index": 3,
+      "reason": "перед страницей нет начала заказа (шапки)",
+      "candidates": [],
+      "output_file": "Нераспознанные_страницы\\стр_004.pdf"
+    },
+    {
+      "index": 4,
+      "reason": "перед страницей нет начала заказа (шапки)",
+      "candidates": [
+        "130000002206"
+      ],
+      "output_file": "Нераспознанные_страницы\\стр_005.pdf"
+    },
+    {
+      "index": 5,
+      "reason": "перед страницей нет начала заказа (шапки)",
+      "candidates": [],
+      "output_file": "Нераспознанные_страницы\\стр_006.pdf"
+    }
+  ],
+  "integrity_issues": [],
+  "pages": [
+    {
+      "index": 0,
+      "sources": [
+        "ocr",
+        "text-layer"
+      ],
+      "numbers": [],
+      "page_infos": [],
+      "header_markers": [],
+      "has_order_title": false,
+      "digit_runs": [],
+      "text_chars": 1985,
+      "errors": []
+    },
+    {
+      "index": 1,
+      "sources": [
+        "ocr",
+        "text-layer"
+      ],
+      "numbers": [],
+      "page_infos": [],
+      "header_markers": [],
+      "has_order_title": false,
+      "digit_runs": [],
+      "text_chars": 1929,
+      "errors": []
+    },
+    {
+      "index": 2,
+      "sources": [
+        "ocr",
+        "text-layer"
+      ],
+      "numbers": [
+        {
+          "value": "130000002206",
+          "raw": "130000002206",
+          "zone": "bottom",
+          "substitutions": 0,
+          "source": "ocr",
+          "line": "Заказ TOPO № 130000002206"
+        }
+      ],
+      "page_infos": [
+        {
+          "n": 3,
+          "m": 5,
+          "raw": "Стр. 3 из 5",
+          "source": "ocr",
+          "ambiguous": false
+        }
+      ],
+      "header_markers": [],
+      "has_order_title": true,
+      "digit_runs": [
+        "130000002206"
+      ],
+      "text_chars": 1824,
+      "errors": []
+    },
+    {
+      "index": 3,
+      "sources": [
+        "ocr",
+        "text-layer"
+      ],
+      "numbers": [],
+      "page_infos": [],
+      "header_markers": [],
+      "has_order_title": false,
+      "digit_runs": [],
+      "text_chars": 1279,
+      "errors": []
+    },
+    {
+      "index": 4,
+      "sources": [
+        "ocr",
+        "text-layer"
+      ],
+      "numbers": [
+        {
+          "value": "130000002206",
+          "raw": "130000002206",
+          "zone": "bottom",
+          "substitutions": 0,
+          "source": "ocr",
+          "line": "Заказ ТОРО № 130000002206"
+        }
+      ],
+      "page_infos": [
+        {
+          "n": 5,
+          "m": 5,
+          "raw": "Стр. 5 из 5",
+          "source": "ocr",
+          "ambiguous": false
+        }
+      ],
+      "header_markers": [],
+      "has_order_title": true,
+      "digit_runs": [
+        "130000002206"
+      ],
+      "text_chars": 1845,
+      "errors": []
+    },
+    {
+      "index": 5,
+      "sources": [
+        "ocr",
+        "text-layer"
+      ],
+      "numbers": [],
+      "page_infos": [],
+      "header_markers": [],
+      "has_order_title": false,
+      "digit_runs": [],
+      "text_chars": 2023,
+      "errors": []
+    },
+    {
+      "index": 6,
+      "sources": [
+        "ocr",
+        "text-layer"
+      ],
+      "numbers": [
+        {
+          "value": "140000002258",
+          "raw": "140000002258",
+          "zone": "top",
+          "substitutions": 0,
+          "source": "ocr",
+          "line": "Заказ ТОРО № 140000002258"
+        }
+      ],
+      "page_infos": [
+        {
+          "n": 1,
+          "m": 3,
+          "raw": "Стр. 1 из 3",
+          "source": "ocr",
+          "ambiguous": false
+        }
+      ],
+      "header_markers": [
+        "резервирован",
+        "заказчик",
+        "инвентарн",
+        "срок выполн",
+        "категория ремонт",
+        "единица оборуд",
+        "техническое место"
+      ],
+      "has_order_title": true,
+      "digit_runs": [
+        "140000002258"
+      ],
+      "text_chars": 1846,
+      "errors": []
+    },
+    {
+      "index": 7,
+      "sources": [
+        "ocr",
+        "text-layer"
+      ],
+      "numbers": [],
+      "page_infos": [],
+      "header_markers": [],
+      "has_order_title": false,
+      "digit_runs": [],
+      "text_chars": 2052,
+      "errors": []
+    },
+    {
+      "index": 8,
+      "sources": [
+        "ocr",
+        "text-layer"
+      ],
+      "numbers": [],
+      "page_infos": [],
+      "header_markers": [],
+      "has_order_title": false,
+      "digit_runs": [],
+      "text_chars": 998,
+      "errors": []
+    },
+    {
+      "index": 9,
+      "sources": [
+        "ocr",
+        "text-layer"
+      ],
+      "numbers": [
+        {
+          "value": "140000002490",
+          "raw": "140000002490",
+          "zone": "top",
+          "substitutions": 0,
+          "source": "text-layer",
+          "line": "3аказ ТоРо N9 140000002490"
+        },
+        {
+          "value": "140000002490",
+          "raw": "140000002490",
+          "zone": "top",
+          "substitutions": 0,
+          "source": "ocr",
+          "line": "Заказ TOPO Ne 140000002490"
+        }
+      ],
+      "page_infos": [
+        {
+          "n": 1,
+          "m": 1,
+          "raw": "Стр. 1 из 1",
+          "source": "ocr",
+          "ambiguous": false
+        }
+      ],
+      "header_markers": [
+        "резервирован",
+        "заказчик",
+        "инвентарн",
+        "срок выполн",
+        "категория ремонт",
+        "единица оборуд",
+        "техническое место"
+      ],
+      "has_order_title": true,
+      "digit_runs": [
+        "9140000002490",
+        "0130000002208",
+        "140000002490",
+        "0130000002208"
+      ],
+      "text_chars": 2884,
+      "errors": []
+    }
+  ]
+}
